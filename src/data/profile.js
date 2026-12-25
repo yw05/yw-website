@@ -17,14 +17,6 @@
       graduation: 'Expected graduation: Fall 2026',
       details: ["Honors: Dean’s List (College of Computing, Data Science, and Society)"],
     },
-    {
-      school: 'Pasadena City College',
-      mark: 'PCC',
-      degree: 'Community college',
-      gpa: '4.0 / 4.0',
-      location: 'Pasadena, CA',
-      details: [],
-    },
   ],
   workExperience: [
     {

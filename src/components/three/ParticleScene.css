@@ -1,0 +1,8 @@
+.particle-scene {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  user-select: none;
+}
+.particle-scene canvas { display: block; pointer-events: none; }

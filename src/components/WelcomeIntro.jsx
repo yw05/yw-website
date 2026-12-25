@@ -1,9 +1,11 @@
-﻿import { useEffect, useRef, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import './WelcomeIntro.css'
 
-export default function WelcomeIntro() {
+export default function WelcomeIntro({ onFinish }) {
   const canvasRef = useRef(null)
-  const [finished, setFinished] = useState(false)
+  // ?intro=0 opens straight onto the page (handy for sharing a section link).
+  const [finished, setFinished] = useState(() => new URLSearchParams(window.location.search).get('intro') === '0')
+  useEffect(() => { if (finished) onFinish?.() }, [finished, onFinish])
 
   useEffect(() => {
     if (finished) return undefined
@@ -40,7 +42,7 @@ export default function WelcomeIntro() {
         const x = flowX * (1 - mix) + spiralX * mix
         const y = flowY * (1 - mix) + spiralY * mix
         context.beginPath()
-        context.fillStyle = `rgba(210,173,110,${(0.25 + (i % 7) / 10) * (1 - spiral * 0.7)})`
+        context.fillStyle = i % 3 ? `rgba(157,178,204,${(0.2 + (i % 7) / 12) * (1 - spiral * 0.7)})` : `rgba(226,188,116,${(0.3 + (i % 7) / 10) * (1 - spiral * 0.7)})`
         context.arc(x, y, 0.8 + i % 3 * 0.55, 0, Math.PI * 2)
         context.fill()
       }

@@ -1,4 +1,4 @@
-﻿.glowing-cursor-ring, .glowing-cursor-dot {
+.glowing-cursor-ring, .glowing-cursor-dot {
   position: fixed;
   top: 0;
   left: 0;
@@ -16,10 +16,10 @@
   height: 32px;
   left: -16px;
   top: -16px;
-  border: 1px solid #dcc58cb3;
+  border: 1px solid #E2BC74b3;
   border-radius: 50%;
-  background: #d9bd7810;
-  box-shadow: 0 0 15px #d9bd7830, inset 0 0 8px #d9bd7818;
+  background: #E2BC7410;
+  box-shadow: 0 0 15px #E2BC7430, inset 0 0 8px #E2BC7418;
   transition: transform 180ms ease, background-color 180ms ease, box-shadow 180ms ease;
 }
 .glowing-cursor-dot span {
@@ -29,10 +29,13 @@
   width: 4px;
   height: 4px;
   border-radius: 50%;
-  background: #f3dfb2;
-  box-shadow: 0 0 7px #f3dfb299;
+  background: #F4DDB0;
+  box-shadow: 0 0 7px #F4DDB099;
 }
-.glowing-cursor-ring[data-interactive="true"] span { transform: scale(1.35); background: #d9bd781b; box-shadow: 0 0 20px #d9bd7840; }
+.glowing-cursor-ring[data-interactive="true"] span { transform: scale(1.35); background: #E2BC741b; box-shadow: 0 0 20px #E2BC7440; }
+/* Over the particle sculpture the ring opens up to signal it can be dragged. */
+html[data-sculpture="hover"] .glowing-cursor-ring[data-interactive="false"] span { transform: scale(2.1); border-style: dashed; background: transparent; }
+html[data-dragging="true"] .glowing-cursor-ring span { transform: scale(1.5); border-style: solid; background: #E2BC7422; }
 @media(hover:hover) and (pointer:fine) {
   .has-glowing-cursor, .has-glowing-cursor * { cursor: none !important; }
 }
