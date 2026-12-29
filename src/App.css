@@ -157,9 +157,9 @@ footer a:hover { color: var(--gold); }
 .button-quiet:hover { border-color: var(--slate); transform: translateY(-2px); }
 
 .skills-panel { padding: 8px 24px; }
-.skill-row { display: grid; grid-template-columns: 150px 1fr; gap: 18px; padding: 16px 0; }
+.skill-row { display: grid; align-items: center; grid-template-columns: 150px 1fr; gap: 18px; padding: 16px 0; }
 .skill-row + .skill-row { border-top: 1px solid var(--line); }
-.skill-row h3 { margin: 4px 0 0; font-size: 14px; font-weight: 500; line-height: 1.4; color: var(--gold); }
+.skill-row h3 { margin: 0; font-size: 14px; font-weight: 500; line-height: 1.4; color: var(--gold); }
 .skill-list { display: flex; flex-wrap: wrap; gap: 6px; }
 .skill-chip {
   padding: 5px 10px;
@@ -298,7 +298,7 @@ h3 { margin: 0; }
   .depth-title { font-size: clamp(54px, 15vw, 76px); }
   .hero-description { font-size: 16.5px; }
   .skills-panel { padding: 4px 18px; }
-  .skill-row { grid-template-columns: 1fr; gap: 10px; }
+  .skill-row { grid-template-columns: 1fr; align-items: start; gap: 10px; }
   .card { padding: 22px 18px; }
   .education-card { grid-template-columns: auto 1fr; gap: 16px; }
   .school-mark { width: 52px; height: 56px; font-size: 30px; }

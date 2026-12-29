@@ -24,22 +24,12 @@
       company: 'Property Plus Management',
       location: 'Los Angeles',
       date: 'May 2024 – May 2026',
-      description: [
-        'Analyzed 10,000+ maintenance records using Python to evaluate vendor costs, job frequency, and property-level spending, improving visibility into operating expenses by 60%.',
-        'Investigated cost anomalies and vendor spending trends across properties, identifying the top 5–10% highest-cost vendors and uncovering approximately $200,000 in potential overspending.',
-        'Created Matplotlib and Seaborn visualizations comparing vendor performance, repair categories, and spending trends, identifying AC, plumbing, and pest control as three major cost drivers to inform operational decisions.',
-      ],
     },
     {
       role: 'Software Engineering Intern',
       company: 'Zoofi Inc',
       location: 'Sunnyvale, CA',
       date: 'September 2025 – December 2025',
-      description: [
-        'Developed Python and FastAPI backend workflows to retrieve customer data from Firebase and transform personal and financial records into structured, queryable datasets for analysis and reporting.',
-        'Built an automated data summarization pipeline using Python and Google ADK, reducing manual reporting time by 60% and improving the efficiency of recurring analytical workflows.',
-        'Integrated backend data processing with AI-enabled summarization to standardize analytical outputs and provide consistent customer insights for product analysis.',
-      ],
     },
   ],
   projects: [

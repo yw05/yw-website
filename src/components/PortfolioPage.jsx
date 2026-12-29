@@ -73,7 +73,6 @@ function Experience() {
         <p className="item-date tilt-lift-sm">{item.date}</p>
         <h3 className="tilt-lift-sm">{item.role}</h3>
         <p className="meta tilt-lift-sm">{item.company}, {item.location}</p>
-        <ul className="bullet-list">{item.description.map(point => <li key={point}>{point}</li>)}</ul>
       </Tilt>
     </li>)}</ol>
   </section>
